@@ -98,7 +98,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Hoàng Nhật Minh
 - Mã học viên: 2A202603992
-- Lớp: AI20K K5 · Track 1
 - Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |

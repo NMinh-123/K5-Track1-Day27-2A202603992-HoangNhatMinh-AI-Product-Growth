@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Giữ chân tuần 4 của người trả tiền, đang XÁM vì chưa tách được người trả tiền (mốc có ngày 19/01/2027), nhưng W4 của mọi người đăng ký đã rơi từ 37% (Đợt 1) xuống 20% (Đợt 3, sau chiến dịch quảng cáo lớn).
+- Luật chạy đầu tiên: Luật 4 (G1 rời bỏ tháng > 5,6% trong 2 tháng), chưa đủ điều kiện hôm nay vì G1 chưa có kỳ gia hạn nào, nhưng Đợt 3 chỉ giữ 20 ÷ 37 ≈ 54% so với Đợt 1 ở W4 nên đây là luật sẽ chạy trước khi có số tháng 01–02/2027.
+- Tôi sẽ KHÔNG: tăng chi quảng cáo để bù người rời đi bằng người mới, và không phát mã giảm giá giữ chân đại trà trước khi phỏng vấn 15 người vừa huỷ.
